@@ -1,0 +1,15 @@
+<svg width="540" height="420" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 140">
+<defs>
+ <linearGradient id="b" x1=".1" y1="0" x2=".78" y2="1"><stop stop-color="#82cdff"/><stop offset=".52" stop-color="#4085df"/><stop offset="1" stop-color="#1945a8"/></linearGradient>
+ <linearGradient id="g" x1=".7" y1=".95" x2=".1" y2=".08"><stop stop-color="#fff193"/><stop offset=".52" stop-color="#ffcc3a"/><stop offset="1" stop-color="#fb9217"/></linearGradient>
+ <path id="logo" d="M-23 -29v-6Q-23 -46 -11 -48Q1 -50 11 -48Q22 -46 22 -35v22Q22 -2 11 -2h-23Q-27 -2 -27 12v10h-9Q-48 22 -49 5q-3 -29 14 -30H0v-4Z"/>
+</defs>
+<g fill="none" stroke="#ffc750" opacity=".65" stroke-linecap="round">
+ <path d="M32 22l-9 6 9 6m107 64 10 8-11 7m-7-15-5 17M24 97h10m-5-5v10M151 44h8m-4-4v8"/><circle cx="140" cy="20" r="2.4"/><circle cx="51" cy="126" r="2.2"/>
+</g>
+<g transform="translate(90 69) rotate(12) skewY(-4) scale(1.06 1.02)">
+<use href="#logo" transform="translate(1 6)" fill="#122969"/><use href="#logo" transform="translate(0 3)" fill="#2357aa"/>
+<use href="#logo" fill="url(#b)" stroke="#79c7ff" stroke-width="1.2"/><circle cx="-11" cy="-38" r="4" fill="#11204f"/>
+<g transform="rotate(180)"><use href="#logo" transform="translate(-1 -6)" fill="#a4540c"/><use href="#logo" transform="translate(0 -3)" fill="#e49120"/>
+<use href="#logo" fill="url(#g)" stroke="#ffe890" stroke-width="1.3"/><circle cx="-11" cy="-38" r="4" fill="#633816"/></g></g>
+</svg>
