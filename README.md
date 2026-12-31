@@ -1,6 +1,6 @@
 <img src=".github/readme-cover.svg" width="100%" alt="Orbit — Study in English and Hinglish." />
 
-[**Open Orbit ↗**](https://hackero112.github.io/orbit-learn/)　·　[Run locally](#guide-1)　·　[Tests](#guide-2)　·　[Publishing](#guide-3)
+[Visual tour](#tour)　·　[**Open Orbit ↗**](https://hackero112.github.io/orbit-learn/)　·　[Run locally](#guide-1)　·　[Tests](#guide-2)　·　[Publishing](#guide-3)
 
 # Orbit
 
@@ -13,7 +13,17 @@ Pick a Punjab diploma Maths I, Maths II or Python lesson. Try a graph or run cod
 
 ---
 
-<img src="https://raw.githubusercontent.com/HackerO112/HackerO112/main/assets/studio/orbit.jpg" width="100%" alt="Orbit study dashboard on a phone" />
+<a name="tour"></a>
+
+## A lesson in three screens
+
+<a href=".github/walkthrough.jpg"><img src=".github/walkthrough.jpg" width="100%" alt="Orbit home, a trigonometry lesson and the Python Code Lab." /></a>
+
+<sub>Browser captures at a phone-sized viewport.</sub>
+
+1. Tap **Start lesson** to open the current mission.
+2. Study the worked example and the accompanying graph.
+3. Switch to **Code Lab** to run a Python experiment.
 
 <a name="guide-1"></a>
 
