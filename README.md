@@ -1,10 +1,27 @@
+<img src=".github/readme-cover.svg" width="100%" alt="Orbit — Study in English and Hinglish." />
+
+[**Open Orbit ↗**](https://hackero112.github.io/orbit-learn/)　·　[Run locally](#guide-1)　·　[Tests](#guide-2)　·　[Publishing](#guide-3)
+
 # Orbit
 
-A mobile-first study app for Punjab diploma Maths I, Maths II and Python. It includes short English and Hinglish lessons, interactive graphs, timed mock papers, flashcards and a browser-based MicroPython editor.
+Pick a Punjab diploma Maths I, Maths II or Python lesson. Try a graph or run code in the browser, then test recall with flashcards or a timed paper.
+
+> **Try Code Lab**  
+> Run `print(sum(range(1, 6)))` in the Python editor. The result should be `15`. Change the upper bound and predict the next result.
+
+<sub>I built this project with substantial help from AI tools, from early design through code and revisions.</sub>
+
+---
+
+<img src="https://raw.githubusercontent.com/HackerO112/HackerO112/main/assets/studio/orbit.jpg" width="100%" alt="Orbit study dashboard on a phone" />
+
+<a name="guide-1"></a>
 
 ## Run locally
 
 Run `python3 -m http.server 8000 --directory docs` from the repository root and open [localhost](http://localhost:8000/). No package installation or build step is required.
+
+<a name="guide-2"></a>
 
 ## Tests
 
@@ -14,6 +31,8 @@ Use Node.js 22 or newer from the repository root.
 node tests/course.mjs
 node tests/exams.mjs
 ```
+
+<a name="guide-3"></a>
 
 ## Publishing
 
